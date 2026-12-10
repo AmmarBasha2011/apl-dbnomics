@@ -3,7 +3,7 @@
  "package": "dbnomics",
  "version": "1.0.0",
  "title": "مكتبة dbnomics للغة APL",
- "description": "مكتبة dbnomics للغة APL. كلمات عربية للغة APL تلف حزمة dbnomics.",
+ "description": "جلب السلاسل الإحصائية من DBnomics بأسماء عربية: التكرار على معلوماتها وتصفيتها.",
  "entry": "dbnomics_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
